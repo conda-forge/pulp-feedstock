@@ -10,18 +10,11 @@ package:
 source:
   url: https://files.pythonhosted.org/packages/source/p/pulp/pulp-${{ version }}.tar.gz
   sha256: 8c3c921a6f5df7be7547d3eb3070227eff2f8beafad333c15bc8f2dd56d2036b
-  patches:
-    # https://github.com/coin-or/pulp/pull/950
-    - patches/rust-build.patch
 
 build:
   number: 0
   skip: match(python, "<3.12")
   script:
-    # part of https://github.com/coin-or/pulp/pull/950
-    - if: unix
-      then: mv pulp/rust rust
-      else: move pulp/rust rust
     - ${{ PYTHON }} -m pip install . -vv
     - cd rust && cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
   python:
@@ -75,3 +68,4 @@ extra:
     - johanneskoester
     - christopher-schroeder
     - mgorny
+    - pb01ka
