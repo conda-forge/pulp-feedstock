@@ -232,4 +232,5 @@ Feedstock Maintainers
 * [@christopher-schroeder](https://github.com/christopher-schroeder/)
 * [@johanneskoester](https://github.com/johanneskoester/)
 * [@mgorny](https://github.com/mgorny/)
+* [@pb01ka](https://github.com/pb01ka/)
 
